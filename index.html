@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Interactive professional portfolio for Gangavaram Joshika, AI and Machine Learning student.">
+    <title>Gangavaram Joshika | AI & ML Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="signalCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Gangavaram Joshika home">
+        <span class="brand-mark">GJ</span>
+        <span>Gangavaram Joshika</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-content">
+          <p class="eyebrow">AI & Machine Learning Student</p>
+          <h1>Building practical AI foundations for real-world and space-tech problems.</h1>
+          <p class="hero-copy">
+            I am a motivated B.Tech student at ICFAI Tech, combining math, programming, and curiosity for space technology into projects that solve clear, useful problems.
+          </p>
+          <div class="hero-actions" aria-label="Contact links">
+            <a class="button primary" href="mailto:joshikagangavaram@gmail.com">Email me</a>
+            <a class="button secondary" href="https://github.com/joshikagangavaram" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button secondary" href="https://www.linkedin.com/in/joshika-gangavaram" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="signal-panel" aria-label="Profile highlights">
+          <div>
+            <span class="metric-value">2024-2028</span>
+            <span class="metric-label">B.Tech AIML, ICFAI Tech</span>
+          </div>
+          <div>
+            <span class="metric-value">7.94</span>
+            <span class="metric-label">CGPA till 2nd year, 1st semester</span>
+          </div>
+          <div>
+            <span class="metric-value">Space + AI</span>
+            <span class="metric-label">Internship exposure and project interests</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="persona section-band" aria-labelledby="persona-title">
+        <div class="section-heading">
+          <p class="eyebrow">Choose a lens</p>
+          <h2 id="persona-title">Explore Joshika as a persona, not a PDF.</h2>
+        </div>
+
+        <div class="persona-shell">
+          <div class="persona-tabs" role="tablist" aria-label="Portfolio personas">
+            <button class="persona-tab active" type="button" role="tab" aria-selected="true" data-persona="recruiter">
+              Recruiter
+            </button>
+            <button class="persona-tab" type="button" role="tab" aria-selected="false" data-persona="engineer">
+              Engineer
+            </button>
+            <button class="persona-tab" type="button" role="tab" aria-selected="false" data-persona="mentor">
+              Mentor
+            </button>
+          </div>
+
+          <article class="persona-card" id="personaCard" aria-live="polite">
+            <p class="persona-kicker" id="personaKicker">Best fit signal</p>
+            <h3 id="personaTitle">Early AI talent with strong learning velocity.</h3>
+            <p id="personaBody">
+              Joshika brings Python, Java, C, machine learning fundamentals, and a practical project mindset. She is looking for opportunities where she can turn academic foundations into production-like experience.
+            </p>
+            <div class="persona-tags" id="personaTags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>Machine Learning</span>
+              <span>Space Tech</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Projects with usable outcomes.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-topline">
+              <h3>FocusFlow</h3>
+              <span>Flask</span>
+            </div>
+            <p>Task and deadline management web app built with Flask, HTML, CSS, and SQLite.</p>
+            <ul>
+              <li>Implemented secure user authentication and session management.</li>
+              <li>Designed database-backed task tracking for productivity workflows.</li>
+              <li>Connected front-end screens with full-stack application logic.</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-topline">
+              <h3>Student Result Management System</h3>
+              <span>Java GUI</span>
+            </div>
+            <p>Desktop application using Java Swing to calculate and display academic results.</p>
+            <ul>
+              <li>Built an interactive UI for student details and marks entry.</li>
+              <li>Used event handling to process inputs dynamically.</li>
+              <li>Calculated totals, percentages, and grades from performance criteria.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="timeline section-band" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience path</p>
+          <h2 id="experience-title">Learning by building, observing, and applying.</h2>
+        </div>
+        <div class="timeline-list">
+          <article class="timeline-item">
+            <time>Feb 2, 2026 - Mar 3, 2026</time>
+            <h3>Winter Internship Technical Training Program</h3>
+            <p>India Space Lab</p>
+            <span>Exposure to drone technology, CanSat and CubeSat programs, rocketry science, remote sensing, GIS, and disaster management applications.</span>
+          </article>
+          <article class="timeline-item">
+            <time>Completed</time>
+            <h3>Night Sky Program, 5 Levels</h3>
+            <p>SDRO Online Space Academy</p>
+            <span>Built foundational astronomy knowledge and sky observation techniques.</span>
+          </article>
+          <article class="timeline-item">
+            <time>2024 - 2028</time>
+            <h3>B.Tech in Artificial Intelligence & Machine Learning</h3>
+            <p>ICFAI Tech, ICFAI Foundation for Higher Education</p>
+            <span>Relevant coursework includes Data Structures, Machine Learning, Probability & Statistics, and Linear Algebra.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Capability map</p>
+          <h2 id="skills-title">Technical strengths with room to grow.</h2>
+        </div>
+        <div class="skills-layout">
+          <div class="skill-cluster">
+            <h3>Programming</h3>
+            <p>Python, Java, C</p>
+          </div>
+          <div class="skill-cluster">
+            <h3>Web</h3>
+            <p>HTML, CSS, Flask</p>
+          </div>
+          <div class="skill-cluster">
+            <h3>Data Tools</h3>
+            <p>NumPy, Pandas, Jupyter Notebook</p>
+          </div>
+          <div class="skill-cluster">
+            <h3>Core Concepts</h3>
+            <p>Data Structures, Machine Learning, OOP</p>
+          </div>
+        </div>
+
+        <div class="cert-strip" aria-label="Certifications">
+          <span>EDA Level 2 - Accenture and NASSCOM FutureSkills Prime</span>
+          <span>Introduction to AI Concepts - Microsoft Learn</span>
+          <span>Introduction to Linux - The Linux Foundation</span>
+          <span>Complete C & C++ Programming - Udemy</span>
+        </div>
+      </section>
+
+      <section class="contact section-band" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="eyebrow">Next opportunity</p>
+          <h2 id="contact-title">Open to internships, training, and AI project opportunities.</h2>
+          <p>
+            The strongest opportunities for me combine applied AI, structured mentorship, and real-world problem solving.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:joshikagangavaram@gmail.com">joshikagangavaram@gmail.com</a>
+          <a class="button secondary" href="tel:+919866604019">+91 98666 04019</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Gangavaram Joshika</span>
+      <span>AI & ML Portfolio</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
